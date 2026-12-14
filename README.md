@@ -104,9 +104,11 @@ On every push to `main`, GitHub Actions will:
 
 In your GitHub repository, go to **Settings → Pages** and set:
 
-- **Source:** Deploy from a branch
+- **Source:** Deploy from a branch (**not** GitHub Actions)
 - **Branch:** `gh-pages`
 - **Folder:** `/ (root)`
+
+If the live URL shows this README instead of the website, the branch is probably set to `main` or **GitHub Actions** — switch it to `gh-pages` and click **Save**.
 
 > If you rename the repository, update the `base` path in `vite.config.js` to match the new repo name (e.g. `base: "/your-repo-name/"`).
 
